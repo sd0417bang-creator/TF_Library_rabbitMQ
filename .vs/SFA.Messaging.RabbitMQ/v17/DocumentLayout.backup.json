@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\implementations\\publishers\\defaultpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\implementations\\publishers\\defaultpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DefaultPublisher.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAADwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:57:00.523Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

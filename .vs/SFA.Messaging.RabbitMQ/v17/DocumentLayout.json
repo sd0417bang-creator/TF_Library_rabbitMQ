@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\implementations\\enterprisemessagingclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\implementations\\enterprisemessagingclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\implementations\\rpc\\defaultrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\implementations\\rpc\\defaultrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\implementations\\publishers\\defaultpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\implementations\\publishers\\defaultpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\implementations\\consumers\\defaultconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\implementations\\consumers\\defaultconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\implementations\\connections\\connectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\implementations\\connections\\connectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\implementations\\connections\\connectionhealthmonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\implementations\\connections\\connectionhealthmonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\healthchecks\\rabbitmqhealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\healthchecks\\rabbitmqhealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\rpcoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\rpcoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\publisheroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\publisheroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\publishcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\publishcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\processingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\processingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\messageproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\messageproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\messagecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\messagecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\eventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\eventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\models\\consumeroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\models\\consumeroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\interfaces\\irpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\interfaces\\irpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\interfaces\\ipublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\interfaces\\ipublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\interfaces\\imessagingclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\interfaces\\imessagingclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\interfaces\\iconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\interfaces\\iconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\interfaces\\iconnectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\interfaces\\iconnectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\interfaces\\iconnectionhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\interfaces\\iconnectionhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\exceptions\\messagingexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\exceptions\\messagingexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\core\\exceptions\\connectionexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\core\\exceptions\\connectionexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|c:\\projects\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\sfa.messaging.rabbitmq\\configuration\\messagingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA337EC7-703D-423E-AF29-A6A81B3585C9}|SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ.csproj|solutionrelative:sfa.messaging.rabbitmq\\configuration\\messagingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnterpriseMessagingClient.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\EnterpriseMessagingClient.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Implementations\\EnterpriseMessagingClient.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\EnterpriseMessagingClient.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Implementations\\EnterpriseMessagingClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:29.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DefaultRpcClient.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Rpc\\DefaultRpcClient.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Implementations\\Rpc\\DefaultRpcClient.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Rpc\\DefaultRpcClient.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Implementations\\Rpc\\DefaultRpcClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:26.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DefaultPublisher.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Implementations\\Publishers\\DefaultPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:23.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DefaultConsumer.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Consumers\\DefaultConsumer.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Implementations\\Consumers\\DefaultConsumer.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Consumers\\DefaultConsumer.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Implementations\\Consumers\\DefaultConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:21.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConnectionManager.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionManager.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionManager.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionManager.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:17.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConnectionHealthMonitor.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionHealthMonitor.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionHealthMonitor.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionHealthMonitor.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Implementations\\Connections\\ConnectionHealthMonitor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:15.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RabbitMQHealthCheck.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\HealthChecks\\RabbitMQHealthCheck.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\HealthChecks\\RabbitMQHealthCheck.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\HealthChecks\\RabbitMQHealthCheck.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\HealthChecks\\RabbitMQHealthCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:13.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Extensions\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Extensions\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:10.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RpcOptions.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\RpcOptions.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\RpcOptions.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\RpcOptions.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\RpcOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:08.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PublisherOptions.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\PublisherOptions.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\PublisherOptions.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\PublisherOptions.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\PublisherOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:06.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PublishContext.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\PublishContext.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\PublishContext.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\PublishContext.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\PublishContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:04.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProcessingResult.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\ProcessingResult.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\ProcessingResult.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\ProcessingResult.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\ProcessingResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:02.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MessageProperties.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\MessageProperties.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\MessageProperties.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\MessageProperties.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\MessageProperties.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:00.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MessageContext.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\MessageContext.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\MessageContext.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\MessageContext.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\MessageContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:58.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EventArgs.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\EventArgs.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\EventArgs.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\EventArgs.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\EventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:56.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConsumerOptions.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\ConsumerOptions.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Models\\ConsumerOptions.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Models\\ConsumerOptions.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Models\\ConsumerOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:54.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IRpcClient.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IRpcClient.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IRpcClient.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IRpcClient.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IRpcClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:52.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IPublisher.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IPublisher.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IPublisher.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IPublisher.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:50.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IMessagingClient.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IMessagingClient.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IMessagingClient.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IMessagingClient.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IMessagingClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:47.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IConsumer.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConsumer.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConsumer.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConsumer.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:45.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IConnectionManager.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionManager.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionManager.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionManager.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:43.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IConnectionHealth.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionHealth.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionHealth.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionHealth.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Interfaces\\IConnectionHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:41.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MessagingException.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Exceptions\\MessagingException.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Exceptions\\MessagingException.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Exceptions\\MessagingException.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Exceptions\\MessagingException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:39.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConnectionException.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Exceptions\\ConnectionException.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Core\\Exceptions\\ConnectionException.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Core\\Exceptions\\ConnectionException.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Core\\Exceptions\\ConnectionException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:37.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MessagingOptions.cs",
+              "DocumentMoniker": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Configuration\\MessagingOptions.cs",
+              "RelativeDocumentMoniker": "SFA.Messaging.RabbitMQ\\Configuration\\MessagingOptions.cs",
+              "ToolTip": "C:\\Projects\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\SFA.Messaging.RabbitMQ\\Configuration\\MessagingOptions.cs",
+              "RelativeToolTip": "SFA.Messaging.RabbitMQ\\Configuration\\MessagingOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:36:35.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
